@@ -1,0 +1,29 @@
+[
+    {
+        "Vegetables": 160,
+        "Fruits": 280,
+        "Cereals": 500,
+        "Pulses": 350,
+        "Oil": 100,
+        "Eggs": 345,
+        "Total": 1735
+    },
+    {
+        "Vegetables": 120,
+        "Fruits": 300,
+        "Cereals": 600,
+        "Pulses": 300,
+        "Oil": 90,
+        "Eggs": 275,
+        "Total": 1685
+    },
+    {
+        "Vegetables": 180,
+        "Fruits": 350,
+        "Cereals": 600,
+        "Pulses": 400,
+        "Oil": 105,
+        "Eggs": 350,
+        "Total": 1985
+    }
+]
